@@ -1,0 +1,16 @@
+{
+  "$schema_note": "Read by irtaza-portfolio.vercel.app. Delete this file to hide the project there.",
+  "show": true,
+  "order": 8,
+  "title": "Invoice Creator",
+  "subtitle": "PDF invoice generator",
+  "description": "Create, save and export invoices as PDF with a live A4 preview, tax and discounts, 10 currencies and custom branding.",
+  "tags": [
+    "React 19",
+    "TypeScript",
+    "PDF export"
+  ],
+  "stack": "React",
+  "live": "https://irtaza173.github.io/Invoice-Creator/?demo",
+  "image": "docs/card.webp"
+}
